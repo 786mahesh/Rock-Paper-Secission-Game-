@@ -28,7 +28,7 @@ def get_win(user_choice,computer_choice):
         (user_choice=='p' and computer_choice=='r')):
             win = "You win"
     else:
-            win = "Computer win"    
+            win = "Computer wins"    
     return win
 def Display(user_choice,computer_choice):
     print(f"you chose {emoji[user_choice]}")
